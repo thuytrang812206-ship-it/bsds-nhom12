@@ -1,0 +1,15 @@
+{
+  "n": 3815,
+  "n_cols": 19,
+  "n_strata": 15,
+  "n_psus": 30,
+  "df_survey": 15,
+  "total_weight": 185320941.47,
+  "missing_counts": {
+    "med": 4
+  },
+  "dbp_zero_count": 5,
+  "cases_140_90": 1319,
+  "cases_controlled_on_med": 580,
+  "cases_130_80": 1928
+}

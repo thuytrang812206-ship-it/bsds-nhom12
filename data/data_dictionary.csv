@@ -1,1 +1,20 @@
 file,column,description,type,unit,valid_range
+data/processed/nhanes_2017_2018_hypertension_3815.csv,SEQN,Mã định danh ẩn danh của người tham gia NHANES 2017–2018 (không chứa thông tin định danh cá nhân),Nominal,ID số nguyên,93708–102956
+data/processed/nhanes_2017_2018_hypertension_3815.csv,SDMVSTRA,Tầng thiết kế lấy mẫu phân tầng nhiều giai đoạn (15 tầng khảo sát),Nominal,Mã tầng nguyên,134–148
+data/processed/nhanes_2017_2018_hypertension_3815.csv,SDMVPSU,Đơn vị lấy mẫu sơ cấp trong mỗi tầng (2 cụm mỗi tầng; tổng 30 cụm),Nominal,Mã cụm nguyên,1–2
+data/processed/nhanes_2017_2018_hypertension_3815.csv,WTMEC2YR,Trọng số khám sức khỏe tại trung tâm khám di động MEC chu kỳ 2 năm,Continuous,Trọng số dân số,4580–419800
+data/processed/nhanes_2017_2018_hypertension_3815.csv,RIDAGEYR,Tuổi tại thời điểm sàng lọc (mẫu người trưởng thành 20–69 tuổi),Continuous,Năm,20–69
+data/processed/nhanes_2017_2018_hypertension_3815.csv,BMXBMI,Chỉ số khối cơ thể đo tại trung tâm khám sức khỏe MEC,Continuous,kg/m²,14.8–84.4
+data/processed/nhanes_2017_2018_hypertension_3815.csv,sbp,Huyết áp tâm thu trung bình từ các lần đo hợp lệ (ưu tiên trung bình lần 2 và 3),Continuous,mmHg,72–234
+data/processed/nhanes_2017_2018_hypertension_3815.csv,dbp,Huyết áp tâm trương trung bình từ các lần đo hợp lệ (0 mmHg có thể xuất hiện ở một số rất ít bản ghi NHANES BPX),Continuous,mmHg,0–126
+data/processed/nhanes_2017_2018_hypertension_3815.csv,med,Tình trạng hiện đang dùng thuốc hạ huyết áp kê đơn theo BPQ050A/BPQ020/BPQ040A (4 bản ghi trống theo nhánh hỏi được kiểm toán),Nominal,0 = không; 1 = có,0–1 (hoặc trống)
+data/processed/nhanes_2017_2018_hypertension_3815.csv,hypertension,Kết cục chính tăng huyết áp theo ngưỡng 140/90 mmHg hoặc đang dùng thuốc hạ áp (sbp >= 140 hoặc dbp >= 90 hoặc med = 1),Nominal,0 = không; 1 = có,0–1
+data/processed/nhanes_2017_2018_hypertension_3815.csv,hypertension130,Kết cục phân tích độ nhạy tăng huyết áp theo ngưỡng ACC/AHA 2017 (sbp >= 130 hoặc dbp >= 80 hoặc med = 1),Nominal,0 = không; 1 = có,0–1
+data/processed/nhanes_2017_2018_hypertension_3815.csv,met_week,Tổng mức hoạt động thể lực quy đổi theo tuần từ các miền công việc/đi lại/giải trí (PAQ; mạnh ×8 và vừa/đi lại ×4),Continuous,MET-phút/tuần,0–58320
+data/processed/nhanes_2017_2018_hypertension_3815.csv,age10,Tuổi đã định tâm tại 45 tuổi và chia thang theo bước 10 năm: (RIDAGEYR - 45) / 10,Continuous,10 năm,-2.5–2.4
+data/processed/nhanes_2017_2018_hypertension_3815.csv,male,Biến giả giới tính nam tạo từ RIAGENDR,Nominal,0 = nữ; 1 = nam,0–1
+data/processed/nhanes_2017_2018_hypertension_3815.csv,bmi5,Chỉ số khối cơ thể đã định tâm tại 25 kg/m² và chia thang theo bước 5 kg/m²: (BMXBMI - 25) / 5,Continuous,5 kg/m²,-2.04–11.88
+data/processed/nhanes_2017_2018_hypertension_3815.csv,former,Biến giả đã bỏ hút thuốc (đã hút >= 100 điếu trong đời nhưng hiện không hút; tham chiếu: chưa từng hút),Nominal,0 = khác; 1 = đã bỏ,0–1
+data/processed/nhanes_2017_2018_hypertension_3815.csv,current,Biến giả hiện đang hút thuốc (tham chiếu: chưa từng hút; loại trừ lẫn nhau với former),Nominal,0 = khác; 1 = đang hút,0–1
+data/processed/nhanes_2017_2018_hypertension_3815.csv,diabetes,Biến giả tự báo cáo từng được nhân viên y tế chẩn đoán đái tháo đường từ DIQ010 (nhóm tham chiếu gộp không và mức giáp ranh),Nominal,0 = không/giáp ranh; 1 = có,0–1
+data/processed/nhanes_2017_2018_hypertension_3815.csv,inactive,Biến giả ít hoạt động thể lực theo khuyến cáo WHO (< 600 MET-phút/tuần),Nominal,0 = đủ (>=600); 1 = ít (<600),0–1

@@ -1,7 +1,9 @@
-datasets: []
-# Ví dụ một mục:
-# - file: data/processed/ten_tep.csv
-#   source: "nơi lấy"
-#   license: "CC BY 4.0"
-#   redistributable: false
-#   synthetic: false
+datasets:
+  - file: data/processed/nhanes_2017_2018_hypertension_3815.csv
+    source: "CDC/NCHS National Health and Nutrition Examination Survey (NHANES) 2017–2018 (DEMO_J, BPX_J, BPQ_J, BMX_J, SMQ_J, DIQ_J, PAQ_J): https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017"
+    license: "U.S. Government Public Domain (CC0 1.0 equivalent; CDC/NCHS public-use data)"
+    redistributable: true
+    synthetic: false
+    n_rows: 3815
+    n_cols: 19
+    sha256: "90cae5411a00231e2530c997c08af7d24825435bd4684e2403b5029aa3da77ee"

@@ -1,0 +1,10 @@
+factor,contrast,or_ref,ci_lo_ref,ci_hi_ref,p_ref,interpretation
+Tuổi,35 lên 45 tuổi,2.6193731599999999,2.1632105759,3.1717280914999999,1.7482700000000001E-5,OR cho thay đổi 10 năm trong khoảng tuổi này; mô hình có thành phần bình phương tuổi.
+Tuổi,55 lên 65 tuổi,1.7869979506,1.3171900917999999,2.4243742002999999,3.4785850999999998E-3,OR cho thay đổi 10 năm trong khoảng tuổi này; không phải OR cố định ở mọi tuổi.
+BMI,25 lên 30 kg/m²,1.6422446946,1.4478335544000001,1.8627608322,7.1619300000000001E-5,OR cho tăng 5 kg/m² trong khoảng BMI này.
+BMI,30 lên 35 kg/m²,1.5154623793999999,1.3995912519,1.6409263920999999,1.4035E-5,OR cho tăng 5 kg/m² trong khoảng BMI này.
+Giới,Nam so với nữ,1.4135490738000001,1.0792113477,1.8514640234999999,2.0116749900000001E-2,Hiệu chỉnh các yếu tố khác trong mô hình.
+Hút thuốc,Đã bỏ so với nhóm tham chiếu,1.0399884107999999,0.8000730036,1.3518465062,0.72704631900000005,KTC 95% chứa 1; chưa thấy bằng chứng liên quan có ý nghĩa ở mô hình này.
+Hút thuốc,Hiện hút so với nhóm tham chiếu,1.2019356595999999,0.88591994689999998,1.6306770541,0.19057242520000001,KTC 95% chứa 1; chưa thấy bằng chứng liên quan có ý nghĩa ở mô hình này.
+Đái tháo đường,Có so với không/giáp ranh,2.39108623,1.6121905448,3.5462888538000001,1.6454306E-3,Nhóm tham chiếu gộp không và mức giáp ranh theo mã hóa phân tích.
+Hoạt động thể lực,Ít hoạt động (<600 MET-phút/tuần) so với ≥600,1.2404968984,0.88153225940000002,1.7456338527999999,0.17360650150000001,KTC 95% chứa 1; chưa thấy bằng chứng liên quan có ý nghĩa ở mô hình này.

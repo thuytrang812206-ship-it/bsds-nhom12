@@ -1,0 +1,166 @@
+{
+  "wald_quad": {
+    "chi2": 11.62198869815202,
+    "F": 5.81099434907601,
+    "p_F": 0.013532584028318093,
+    "F_adj": 5.423594725804276,
+    "p_F_adj": 0.01802832382560778,
+    "d1": 2,
+    "d2": 15
+  },
+  "wald_inter": {
+    "chi2": 16.772793902889703,
+    "F": 8.386396951444851,
+    "p_F": 0.003591442356946298,
+    "F_adj": 7.8273038213485275,
+    "p_F_adj": 0.005226981628419148,
+    "d1": 2,
+    "d2": 15
+  },
+  "cook_max": 0.0697,
+  "cv_models": {
+    "M1_AgeSex": {
+      "auc_weighted": 0.7781,
+      "auc_unweighted": 0.7907,
+      "brier_weighted": 0.1655,
+      "cal_intercept": -0.014,
+      "cal_slope": 0.981
+    },
+    "M2_Linear": {
+      "auc_weighted": 0.8121,
+      "auc_unweighted": 0.8145,
+      "brier_weighted": 0.1535,
+      "cal_intercept": -0.031,
+      "cal_slope": 0.961
+    },
+    "M3_Quadratic": {
+      "auc_weighted": 0.8128,
+      "auc_unweighted": 0.8125,
+      "brier_weighted": 0.1525,
+      "cal_intercept": -0.029,
+      "cal_slope": 0.961
+    },
+    "M4_Interaction": {
+      "auc_weighted": 0.8131,
+      "auc_unweighted": 0.8139,
+      "brier_weighted": 0.1524,
+      "cal_intercept": -0.037,
+      "cal_slope": 0.948
+    }
+  },
+  "deciles_m3": [
+    {
+      "decile": 1,
+      "n": 381,
+      "pred_pct": 1.71,
+      "obs_pct": 1.74
+    },
+    {
+      "decile": 2,
+      "n": 382,
+      "pred_pct": 4.41,
+      "obs_pct": 2.24
+    },
+    {
+      "decile": 3,
+      "n": 381,
+      "pred_pct": 8.98,
+      "obs_pct": 7.35
+    },
+    {
+      "decile": 4,
+      "n": 382,
+      "pred_pct": 15.23,
+      "obs_pct": 19.03
+    },
+    {
+      "decile": 5,
+      "n": 381,
+      "pred_pct": 23.23,
+      "obs_pct": 29.1
+    },
+    {
+      "decile": 6,
+      "n": 382,
+      "pred_pct": 32.31,
+      "obs_pct": 38.56
+    },
+    {
+      "decile": 7,
+      "n": 381,
+      "pred_pct": 40.97,
+      "obs_pct": 37.27
+    },
+    {
+      "decile": 8,
+      "n": 382,
+      "pred_pct": 51.06,
+      "obs_pct": 41.97
+    },
+    {
+      "decile": 9,
+      "n": 381,
+      "pred_pct": 61.89,
+      "obs_pct": 56.16
+    },
+    {
+      "decile": 10,
+      "n": 382,
+      "pred_pct": 76.97,
+      "obs_pct": 81.08
+    }
+  ],
+  "classification_m3": {
+    "thr_28_3": {
+      "threshold": 0.2827,
+      "sensitivity": 76.3,
+      "specificity": 69.5,
+      "ppv": 49.6,
+      "npv": 88.1
+    },
+    "thr_50_0": {
+      "threshold": 0.5,
+      "sensitivity": 45.2,
+      "specificity": 88.5,
+      "ppv": 60.9,
+      "npv": 80.4
+    }
+  },
+  "sensitivity": [
+    {
+      "scenario": "Chính (140/90 + thuốc, có trọng số)",
+      "or_age_35_45": 2.619,
+      "or_bmi_25_30": 1.642,
+      "or_male": 1.414,
+      "or_diabetes": 2.391
+    },
+    {
+      "scenario": "KB1: Ngưỡng ACC/AHA 130/80 mmHg",
+      "or_age_35_45": 1.954,
+      "or_bmi_25_30": 1.531,
+      "or_male": 1.999,
+      "or_diabetes": 2.433
+    },
+    {
+      "scenario": "KB2: Bỏ tiêu chí thuốc (chỉ đo BP)",
+      "or_age_35_45": 2.094,
+      "or_bmi_25_30": 1.39,
+      "or_male": 1.462,
+      "or_diabetes": 0.886
+    },
+    {
+      "scenario": "KB3a: Cắt trọng số phân vị 99%",
+      "or_age_35_45": 2.657,
+      "or_bmi_25_30": 1.628,
+      "or_male": 1.415,
+      "or_diabetes": 2.344
+    },
+    {
+      "scenario": "KB3b: Không trọng số khảo sát",
+      "or_age_35_45": 2.645,
+      "or_bmi_25_30": 1.503,
+      "or_male": 1.356,
+      "or_diabetes": 1.588
+    }
+  ]
+}

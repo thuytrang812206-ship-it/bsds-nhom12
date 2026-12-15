@@ -1,11 +1,11 @@
 # Thông tin dự án. Không ghi họ tên, mã số sinh viên hay email ở đây.
-title: "[ĐIỀN M1: tên đề tài]"
-milestone: M1            # mốc đang làm: M1, M2, M3, M4
-members:                 # mỗi thành viên một mục; thêm hoặc xoá cho đúng sĩ số
+title: "Phân tích các yếu tố nguy cơ liên quan đến tăng huyết áp bằng hồi quy logistic nhị phân (NHANES 2017–2018)"
+milestone: M4            # mốc đang làm: M1, M2, M3, M4
+members:                 # mỗi thành viên một mục; dùng mã ẩn danh
   - id: TV1
     github: ""
   - id: TV2
-    github: ""
-chapters: []             # chương giáo trình liên quan, ví dụ [3]
-data_type: ""            # synthetic | open | restricted
-sharing: private         # private | public
+    github: "thuytrang812206-ship-it"
+chapters: [2, 3, 4, 6]   # thống kê mô tả, ước lượng, kiểm định giả thuyết, hồi quy logistic
+data_type: open          # synthetic | open | restricted
+sharing: public          # private | public
